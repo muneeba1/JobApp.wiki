@@ -65,7 +65,7 @@ _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
 Day 1:
-* Create Prototype/Wireframe (all day).
+* Create Prototype/Wireframe (all day)
 
 Day 2:
 * Set up deliverables: View Controllers, Labels, Buttons (1 hour)
