@@ -65,12 +65,12 @@ _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
 Day 1:
--Create Prototype/Wireframe (all day).
+* Create Prototype/Wireframe (all day).
 
 Day 2:
--Set up deliverables: View Controllers, Labels, Buttons (1 hour)
--Look at the Indeed App, figure out how to make your app different from others (1 hour)
--Start integrating Indeed API (3 hours).
+* Set up deliverables: View Controllers, Labels, Buttons (1 hour)
+* Look at the Indeed App, figure out how to make your app different from others (1/2 hour)
+* -Start integrating Indeed API (3 hours).
 
 Day 3:
 * Working on API
@@ -81,33 +81,33 @@ Day 3:
 ***** Insert Attribution for Indeed.
 
 Day 4:
--Build/Finish PT Jobs page (add API to this page) (5 hours/all day).
+* Build/Finish PT Jobs page (add API to this page) (5 hours/all day).
 
 Day 5:
--Build/Finish Internships page (add API) (2 hours).
--Build/Finish Summer Programs page (add API). (2 hours).
--Test throughly/Polish all pages (1 hour).
+* Build/Finish Internships page (add API) (2 hours).
+* Build/Finish Summer Programs page (add API). (2 hour-s).
+* Test throughly/Polish all pages (1 hour).
 
 #### Week 3
 * [goals for the week]
 
-Finish all core features.
+* Finish all core features.
 
 #### Week 4
 * [goals for the week, should be finishing all core features]
 
-Work more on the UI/functionality.
+* Work more on the UI/functionality.
 
 #### Week 5
 _starting the polish_
 * [goals for the week]
 
-Test, Polish, Test, Polish.
+* Test, Polish, Test, Polish.
 
 #### Week 6
 _submitting to the App Store_
 * [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
-Any last minute changes.
+* Any last minute changes.
 
 [Back to top ^](#)
