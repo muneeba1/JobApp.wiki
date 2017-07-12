@@ -8,14 +8,14 @@
 To create an job board app for high school and college students. They can view and apply for part time jobs, internships, and summer programs.
 
 #### Audience
-[who is this app targeting?]
-
 High school and college students.
 
-#### Experience
-[how will your users interact with this app?]
 
+
+#### Experience
 1. Apply to jobs
+
+
 
 [Back to top ^](#)
 
@@ -24,12 +24,14 @@ High school and college students.
 ### Technical
 
 #### Screens
-* [PT Jobs, Internships, Summer Programs.]
+* PT Jobs
+* Internships
+* Summer Programs
 
 
 
 #### External services
-* [Indeed API]
+* Indeed API
 
 
 
@@ -38,7 +40,9 @@ High school and college students.
   * [list all views you will need]
 
 * View Controllers
-  * [PTJobsViewController, InternshipsViewController, SPViewController]
+  * PTJobsViewController
+  * InternshipsViewController
+  * SummerViewController
 
 
 All my screens
@@ -46,7 +50,7 @@ All my screens
   * [list any other classes you will need]
 
 #### Data models
-* [JobPost]
+* JobPost
 
 [Back to top ^](#)
 
@@ -69,7 +73,7 @@ Day 1:
 Day 2:
 * Set up deliverables: View Controllers, Labels, Buttons (1 hour)
 * Look at the Indeed App, figure out how to make your app different from others (1/2 hour)
-* -Start integrating Indeed API (3 hours).
+* Start integrating Indeed API (3 hours).
 
 Day 3:
 * Working on API
