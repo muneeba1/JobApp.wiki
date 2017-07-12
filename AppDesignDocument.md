@@ -61,7 +61,7 @@ All my screens
 
 #### Week 1
 _planing your app_
-* [goals for the week]
+* Planning my app.
 
 #### Week 2
 _finishing a usable build_
@@ -91,24 +91,20 @@ _finishing a usable build_
     * Test throughly/Polish all pages (1 hour).
 
 #### Week 3
-* [goals for the week]
 
 * Finish all core features.
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
 
 * Work more on the UI/functionality.
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
 
 * Test, Polish, Test, Polish.
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
 
 * Any last minute changes.
 
