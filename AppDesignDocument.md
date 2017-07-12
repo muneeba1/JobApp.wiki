@@ -24,30 +24,29 @@ High school and college students.
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* [PT Jobs, Internships, Summer Programs.]
 
-PT Jobs, Internships, Summer Programs.
+
 
 #### External services
-* [list which APIs or external services will your app use?]
+* [Indeed API]
 
-Indeed API
+
 
 #### Views, View Controllers, and other Classes
 * Views
   * [list all views you will need]
 
 * View Controllers
-  * [list all view controllers you will need]
+  * [PTJobsViewController, InternshipsViewController, SPViewController]
 
-PTJobsViewController, InternshipsViewController, SPViewController
 
 All my screens
 * Other Classes
   * [list any other classes you will need]
 
 #### Data models
-* [list all Parse data models your app will need]
+* [JobPost]
 
 [Back to top ^](#)
 
