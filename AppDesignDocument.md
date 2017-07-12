@@ -67,15 +67,15 @@ _planing your app_
 _finishing a usable build_
 * [goals for the week, should be finishing a usable app]
 
-Day 1:
+Monday:
 * Create Prototype/Wireframe (all day)
 
-Day 2:
+Tuesday:
 * Set up deliverables: View Controllers, Labels, Buttons (1 hour)
 * Look at the Indeed App, figure out how to make your app different from others (1/2 hour)
 * Start integrating Indeed API (3 hours).
 
-Day 3:
+Wednesday:
 * Working on API
     * Create initializer for XML (2 hours)
     * Formulate Alamofire requests (2 hours) Postman
@@ -83,10 +83,10 @@ Day 3:
 
 ***** Insert Attribution for Indeed.
 
-Day 4:
+Thursday:
 * Build/Finish PT Jobs page (add API to this page) (5 hours/all day).
 
-Day 5:
+Friday:
 * Build/Finish Internships page (add API) (2 hours).
 * Build/Finish Summer Programs page (add API). (2 hour-s).
 * Test throughly/Polish all pages (1 hour).
