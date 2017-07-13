@@ -86,7 +86,7 @@ _finishing a usable build_
      * Present data in tableview (1 hour)
      * Filter data for PT Jobs (5 mins)
      * Setup search bar (1 hour)
-     * Setup picker controller for location (1 hour)
+     * Setup Detailed View page
 
 * Friday:
     * Start on UI (all day).
