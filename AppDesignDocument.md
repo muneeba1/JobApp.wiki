@@ -84,7 +84,8 @@ _finishing a usable build_
 
 * Thursday:
      * Customize URL for each user search (1 hour)
-     * Continue working on API (4 hours)
+     * Present data in tableview (2 hours)
+     * Filter data for PT Jobs (1/2 hour)
 
 * Friday:
     * Build/Finish PT Jobs page (add API to this page) (5 hours/all day).
