@@ -83,36 +83,15 @@ _finishing a usable build_
 ***** Insert Attribution for Indeed.
 
 * Thursday:
-     * Customize URL for each user search (1 hour)
-     * Present data in tableview (2 hours)
-     * Filter data for PT Jobs (1/2 hour)
+     * Present data in tableview (1 hour)
+     * Filter data for PT Jobs (5 mins)
+     * Setup search bar (1 hour)
+     * Setup picker controller for location (1 hour)
 
 * Friday:
-    * Build/Finish PT Jobs page (add API to this page) (5 hours/all day).
+    * Start on UI (all day).
 
 #### Week 3
-
-* Monday:
-    * Build/Finish Internships page (add API) (3 hours).
-    * Build/Finish Summer Programs page (add API). (2 hours).
-
-* Tuesday:
-    * Test throughly/Polish all pages (1 hour).
-    * Start/Finish working on UI (4 hours).
-
-* Wednesday:
-    * Test everything/Polish (1 hour).
-    * Work on Adding a Job Post page for employers (4 hours).
-
-* Thursday:
-    * Test/Polish Employers Page (1 hour)
-    * Start/Finish Reviews page (4 hours)
-
-* Friday:
-    * Test/Polish Reviews Page (1 hour)
-    * Test/Polish all pages (2 hours)
-        * Work more on UI   (1 hour)
-        * Work on functionality of pages(1 hour)
 
 * Finish all core features.
 
