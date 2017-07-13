@@ -37,7 +37,7 @@ High school and college students.
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * PostsTableViewCell
 
 * View Controllers
   * PTJobsViewController
