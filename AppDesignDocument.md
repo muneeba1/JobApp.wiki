@@ -91,23 +91,23 @@ _finishing a usable build_
 
 #### Week 3
 
-Monday:
+* Monday:
     * Build/Finish Internships page (add API) (3 hours).
     * Build/Finish Summer Programs page (add API). (2 hours).
 
-Tuesday:
+* Tuesday:
     * Test throughly/Polish all pages (1 hour).
     * Start/Finish working on UI (4 hours).
 
-Wednesday:
+* Wednesday:
     * Test everything/Polish (1 hour).
     * Work on Adding a Job Post page for employers (4 hours).
 
-Thursday:
+* Thursday:
     * Test/Polish Employers Page (1 hour)
     * Start/Finish Reviews page (4 hours)
 
-Friday:
+* Friday:
     * Test/Polish Reviews Page (1 hour)
     * Test/Polish all pages (2 hours)
         * Work more on UI   (1 hour)
