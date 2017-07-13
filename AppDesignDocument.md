@@ -80,7 +80,7 @@ _finishing a usable build_
         * Formulate Alamofire requests (2 hours)
    
 
-***** Insert Attribution for Indeed.
+
 
 * Thursday:
      * Present data in tableview (1 hour)
@@ -101,7 +101,7 @@ _finishing a usable build_
 
 #### Week 5
 _starting the polish_
-
+* Insert Attribution for Indeed.
 * Test, Polish, Test, Polish.
 
 #### Week 6
