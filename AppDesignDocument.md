@@ -85,11 +85,12 @@ _finishing a usable build_
 * Thursday:
      * Present data in tableview (1 hour)
      * Filter data for PT Jobs (5 mins)
-     * Setup search bar (1 hour)
-     * Setup Detailed View page
+     * Figure out search bar stuff (took rest of the day)
+     
 
 * Friday:
-    * Start on UI (all day).
+    * Setup search bar (1 hour)
+    * Setup Detailed View page
 
 #### Week 3
 
