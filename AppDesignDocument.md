@@ -70,22 +70,22 @@ _finishing a usable build_
     * ~~Create Prototype/Wireframe (all day)~~
 
 * Tuesday:
-    * Set up deliverables: View Controllers, Labels, Buttons (1 hour)
-    * Look at the Indeed App, figure out how to make your app different from others (1/2 hour)
-    * Start integrating Indeed API (3 hours).
+    * ~~Set up deliverables: View Controllers, Labels, Buttons (1 hour)~~
+    * ~~Look at the Indeed App, figure out how to make your app different from others (1/2 hour)~~
+    * ~~Start integrating Indeed API (3 hours).~~
 
 * Wednesday:
-    * Working on API
-        * Create initializer for XML (2 hours)
-        * Formulate Alamofire requests (2 hours)
+    * ~~Working on API~~
+        * ~~Create initializer for XML (2 hours)~~
+        *~~ Formulate Alamofire requests (2 hours)~~
    
 
 
 
 * Thursday:
-     * Present data in tableview (1 hour)
-     * Filter data for PT Jobs (5 mins)
-     * Figure out search bar stuff (took rest of the day)
+     * ~~Present data in tableview (1 hour)~~
+     * ~~Filter data for PT Jobs (5 mins)~~
+     * ~~Figure out search bar stuff (took rest of the day)~~
      
 
 * Friday:
