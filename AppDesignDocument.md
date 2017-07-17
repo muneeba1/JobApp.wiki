@@ -67,7 +67,7 @@ _planing your app_
 _finishing a usable build_
 
 * Monday:
-    * Create Prototype/Wireframe (all day)
+    * ~~Create Prototype/Wireframe (all day)~~
 
 * Tuesday:
     * Set up deliverables: View Controllers, Labels, Buttons (1 hour)
