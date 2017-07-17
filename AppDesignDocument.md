@@ -93,8 +93,24 @@ _finishing a usable build_
     * Setup Detailed View page
 
 #### Week 3
+* Monday:
+    * Setup detailed view page (all day)
 
-* Finish all core features.
+* Tuesday:
+    * Finish setting up search bar (all day)
+
+* Wednesday:
+    * Finish Internships page (2.5 hours)
+    * Finish Summer Programs page (2.5 hours)
+
+* Thursday:
+    * Polish/Test all pages (1 hour)
+    * Start on UI (rest of the day)
+
+* Friday:
+    * Polish UI (1 hour)
+    * Work on functionality/UI (2 hours)
+    * Make any necessary changes (2 hours)
 
 #### Week 4
 
