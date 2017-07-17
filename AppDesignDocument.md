@@ -97,7 +97,8 @@ _finishing a usable build_
     * Setup detailed view page (all day)
 
 * Tuesday:
-    * Finish setting up search bar (all day)
+    * Finish setting up search bar (4 hours)
+    * Figure out how to make it not be space sensitive
 
 * Wednesday:
     * Finish Internships page (2.5 hours)
