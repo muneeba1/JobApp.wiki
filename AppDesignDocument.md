@@ -95,15 +95,18 @@ _finishing a usable build_
 #### Week 3
 * Monday:
     * Setup detailed view page (all day)
-        * Create detailedViewController
-        * Create segue between cell and detailedViewController
-        * Get data from PTJobsViewController using prepare for segue func
-        * Setup all labels/variables 
-        * Setup Apply button to open url in web view 
+        * ~~Create detailedViewController~~
+        * ~~Create segue between cell and detailedViewController~~
+        * ~~Get data from PTJobsViewController using prepare for segue func~~
+        * ~~Setup all labels/variables~~
 
 * Tuesday:
-    * Finish setting up search bar (4 hours)
-    * Figure out how to make it not be space sensitive
+    * Setup Apply button to open url in web view (1 hour)
+    * Finish setting up search bar
+        * setup keyword search bar
+        * setup location search bar
+        * modify url to load data using search bar data
+        * Figure out how to make it not be space sensitive
 
 * Wednesday:
     * Finish Internships page (2.5 hours)
