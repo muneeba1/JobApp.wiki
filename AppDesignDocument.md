@@ -89,8 +89,8 @@ _finishing a usable build_
      
 
 * Friday:
-    * Setup search bar (1 hour)
-    * Setup Detailed View page
+    * ~~Setup search bar (1 hour)~~
+    * ~~Setup Detailed View page~~
 
 #### Week 3
 * Monday:
@@ -103,9 +103,9 @@ _finishing a usable build_
 * Tuesday:
     *~~ Setup Apply button to open url in web view (1 hour)~~
     * Finish setting up search bar
-        * setup keyword search bar (1 hour)
+        * ~~setup keyword search bar (1 hour)~~
         * setup location search bar (1 hour)
-        * modify url to load data using search bar data(1 hour)
+        *~~ modify url to load data using search bar data(1 hour)~~
         * Figure out how to make it not be space sensitive (1 hour)
 
 
