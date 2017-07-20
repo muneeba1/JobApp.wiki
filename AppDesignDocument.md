@@ -110,8 +110,9 @@ _finishing a usable build_
     * ~~setup pagination~~
 
 * Thursday:
-    * Polish/Test all pages (1 hour)
-    * Start on UI (rest of the day)
+    * Start on UI (2 hours)
+    * Figure out how to make the url not be space sensitive (1/2 hour-1 hour)
+    * Setup location search bar (2 hours)
 
 * Friday:
     * Polish UI (1 hour)
