@@ -112,7 +112,8 @@ _finishing a usable build_
 * Thursday:
     * Start on UI (2 hours)
     * Figure out how to make the url not be space sensitive (1/2 hour-1 hour)
-    * Setup location search bar (2 hours)
+    * Figure out how to display on all devices (1 hour)
+    * Setup location search bar (1 hour)
 
 * Friday:
     * Polish UI (1 hour)
