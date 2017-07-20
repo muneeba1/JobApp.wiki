@@ -101,7 +101,7 @@ _finishing a usable build_
         * ~~Setup all labels/variables~~
 
 * Tuesday:
-    *~~ Setup Apply button to open url in web view (1 hour)~~
+    *~~Setup Apply button to open url in web view (1 hour)~~
     * Finish setting up search bar
         * ~~setup keyword search bar (1 hour)~~
         * ~~modify url to load data using search bar data(1 hour)~~
