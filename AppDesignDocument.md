@@ -104,14 +104,10 @@ _finishing a usable build_
     *~~ Setup Apply button to open url in web view (1 hour)~~
     * Finish setting up search bar
         * ~~setup keyword search bar (1 hour)~~
-        *~~ modify url to load data using search bar data(1 hour)~~
-        * Figure out how to make it not be space sensitive (1 hour)
-
+        * ~~modify url to load data using search bar data(1 hour)~~
 
 * Wednesday:
-    * makestagram tutorial about pagination step 25?
-    * setup location search bar (1 hour)
-
+    * ~~setup pagination~~
 
 * Thursday:
     * Polish/Test all pages (1 hour)
