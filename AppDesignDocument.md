@@ -113,8 +113,8 @@ _finishing a usable build_
     *~~Start on UI (2 hours)~~
 
 * Friday:
-    * Figure out how to make the url not be space sensitive (1/2 hour-1 hour)
-    * Figure out how to display on all devices (1 hour)
+    * ~~Figure out how to make the url not be space sensitive (1/2 hour-1 hour)~~
+    * Add attributes for Indeed and Icons8.
     * Setup location search bar (1 hour)
 
 #### Week 4
