@@ -110,15 +110,12 @@ _finishing a usable build_
     * ~~setup pagination~~
 
 * Thursday:
-    * Start on UI (2 hours)
+    *~~Start on UI (2 hours)~~
+
+* Friday:
     * Figure out how to make the url not be space sensitive (1/2 hour-1 hour)
     * Figure out how to display on all devices (1 hour)
     * Setup location search bar (1 hour)
-
-* Friday:
-    * Polish UI (1 hour)
-    * Work on functionality/UI (2 hours)
-    * Make any necessary changes (2 hours)
 
 #### Week 4
 
