@@ -90,7 +90,7 @@ _finishing a usable build_
 
 #### Week 3
 * Monday:
-    * Setup detailed view page (all day)
+    *~~Setup detailed view page (all day)~~
         * ~~Create detailedViewController~~
         * ~~Create segue between cell and detailedViewController~~
         * ~~Get data from PTJobsViewController using prepare for segue func~~
@@ -98,7 +98,7 @@ _finishing a usable build_
 
 * Tuesday:
     *~~Setup Apply button to open url in web view (1 hour)~~
-    * Finish setting up search bar
+    *~~Finish setting up search bar~~
         * ~~setup keyword search bar (1 hour)~~
         * ~~modify url to load data using search bar data(1 hour)~~
 
@@ -116,7 +116,7 @@ _finishing a usable build_
 #### Week 4
 
 * Monday:
-    * Get location search bar to show results (1 hour)
+    *~~Get location search bar to show results (1 hour)~~
     * Add search/cancel buttons to search bar (1/2 hour)
     * Add functionality to search/cancel buttons. Search will show results, cancel will reload original data (1/2      hour)
     * Integrate location search bar with scrollView (1 hour)
