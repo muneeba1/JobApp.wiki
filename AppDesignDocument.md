@@ -78,16 +78,12 @@ _finishing a usable build_
     * ~~Working on API~~
         * ~~Create initializer for XML (2 hours)~~
         *~~ Formulate Alamofire requests (2 hours)~~
-   
-
-
 
 * Thursday:
      * ~~Present data in tableview (1 hour)~~
      * ~~Filter data for PT Jobs (5 mins)~~
      * ~~Figure out search bar stuff (took rest of the day)~~
      
-
 * Friday:
     * ~~Setup search bar (1 hour)~~
     * ~~Setup Detailed View page~~
@@ -120,14 +116,61 @@ _finishing a usable build_
 #### Week 4
 
 * Monday:
-    * Work on location search bar
+    * Get location search bar to show results (1 hour)
+    * Add search/cancel buttons to search bar (1/2 hour)
+    * Add functionality to search/cancel buttons. Search will show results, cancel will reload original data (1/2      hour)
+    * Integrate location search bar with scrollView (1 hour)
+    * Format location search bar to only show when user clicks only keyword search bar(2 hours)
 
-* Work more on the UI/functionality.
+* Tuesday:
+    * Polish/Test all pages throughly (1 hour)
+    * Ship app?(1 hour)
+    * Add a favorite button to all posts/pages (5 mins)
+        * Prototype favorites/saved page (1/2 hour)
+    * Work on page (2 hours)
+        * add to storyboard
+        * create controller 
+        * setup controller
+        * add delete button 
+        * append all favorited posts to page
+        * add favorited button animation
+
+* Wednesday:
+    * Work on add a post job page (4 hours)
+        * Create a prototype of page (1/2 hour)
+        * Add to storyboard
+        * Create controller
+        * Setup controller (Labels and text fields for job post components: jobName, compName, location, 
+description, pay)
+        * Add save/cancel/post buttons
+        * Append post to jobs array when user clicks on post button
+    * Test throughly (1/2 hour)
+    * Research Glassdoor API for reviews page (1/2 hour)
+
+* Thursday:
+    * Work on Reviews page (4.5 hours)
+        * Create a prototype of page (1/2 hour)
+        * Add to storyboard
+        * Create controller
+        * Setup controller
+        * Integrate Api
+        * Add a add review button 
+* Friday:
+    * Work on Review Button page (2 hours)
+        * Prototype add review page ( 1/2 hour)
+        * create storyboard
+        * create controller
+        * setup controller
+        * add save/cancel/post buttons
+        * append review post to reviews page
+    * Add UI to all new pages (1 hour)
+    * Test/Polish all pages (1 hour)
 
 #### Week 5
 _starting the polish_
-* Insert Attribution for Indeed.
-* Test, Polish, Test, Polish.
+
+
+
 
 #### Week 6
 _submitting to the App Store_
