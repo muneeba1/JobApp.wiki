@@ -116,13 +116,23 @@ _finishing a usable build_
 #### Week 4
 
 * Monday:
-    *~~Get location search bar to show results (1 hour)~~
-    * Add search/cancel buttons to search bar (1/2 hour)
-    * Add functionality to search/cancel buttons. Search will show results, cancel will reload original data (1/2      hour)
-    * Integrate location search bar with scrollView (1 hour)
-    * Format location search bar to only show when user clicks only keyword search bar(2 hours)
+
 
 * Tuesday:
+//absent
+
+* Wednesday:
+
+    *~~Get location search bar to show results (1 hour)~~
+    *~~ Integrate location search bar with scrollView(1 hour)~~
+
+* Thursday:
+   * Add search/cancel buttons to search bar (1/2 hour)
+   * Add functionality to search/cancel buttons. Search will show results, cancel will reload original data (1/2      hour)
+   * Format location search bar to only show when user clicks only keyword search bar(2 hours)
+
+* Friday:
+
     * Polish/Test all pages throughly (1 hour)
     * Ship app?(1 hour)
     * Add a favorite button to all posts/pages (5 mins)
@@ -135,8 +145,12 @@ _finishing a usable build_
         * append all favorited posts to page
         * add favorited button animation
 
-* Wednesday:
-    * Work on add a post job page (4 hours)
+
+#### Week 5
+_starting the polish_
+
+Monday:
+ * Work on add a post job page (4 hours)
         * Create a prototype of page (1/2 hour)
         * Add to storyboard
         * Create controller
@@ -147,15 +161,16 @@ description, pay)
     * Test throughly (1/2 hour)
     * Research Glassdoor API for reviews page (1/2 hour)
 
-* Thursday:
-    * Work on Reviews page (4.5 hours)
+Tuesday:
+ * Work on Reviews page (4.5 hours)
         * Create a prototype of page (1/2 hour)
         * Add to storyboard
         * Create controller
         * Setup controller
         * Integrate Api
         * Add a add review button 
-* Friday:
+
+Wednesday:
     * Work on Review Button page (2 hours)
         * Prototype add review page ( 1/2 hour)
         * create storyboard
@@ -165,11 +180,6 @@ description, pay)
         * append review post to reviews page
     * Add UI to all new pages (1 hour)
     * Test/Polish all pages (1 hour)
-
-#### Week 5
-_starting the polish_
-
-
 
 
 #### Week 6
