@@ -127,12 +127,11 @@ _finishing a usable build_
     *~~ Integrate location search bar with scrollView(1 hour)~~
 
 * Thursday:
-   * Add search/cancel buttons to search bar (1/2 hour)
-   * Add functionality to search/cancel buttons. Search will show results, cancel will reload original data (1/2      hour)
-   * Format location search bar to only show when user clicks only keyword search bar(2 hours)
+   * ~~Add search/cancel buttons to search bar (1/2 hour)~~
+   *~~Add functionality to search/cancel buttons. Search will show results, cancel will reload original data (1/2      hour)~~
+   *~~Polish UI~~
 
 * Friday:
-
     * Polish/Test all pages throughly (1 hour)
     * Ship app?(1 hour)
     * Add a favorite button to all posts/pages (5 mins)
